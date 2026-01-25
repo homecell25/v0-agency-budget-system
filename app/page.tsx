@@ -48,7 +48,7 @@ export default function HomePage() {
       {/* Header */}
       <div className="bg-white px-6 pt-8 pb-6 border-b border-neutral-200">
         <div className="flex items-center justify-center mb-6">
-          <div className="relative w-24 h-24">
+          <div className="relative w-64 h-64">
             <Image
               src="/logo.png"
               alt="Viralize"
